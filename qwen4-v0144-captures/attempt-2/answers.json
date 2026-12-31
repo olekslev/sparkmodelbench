@@ -1,0 +1,290 @@
+{
+  "probe": "answers-v3",
+  "family": "Qwen4-35B-A3B",
+  "model": "qwen4-35b-a3b-nvfp4",
+  "build_revision": "ef6267689e096bf9e1cc98f99ff82bd44eadf33c",
+  "result_sha256": "c3cea5c41a262f3dd2408dc56e581b455f73ca2437a1cd97b66a41536f5e0435",
+  "reference": "f34b677d8d259b028e598f2527a7e0a06ef83aed055aeb8096d31e85c2dfc01b",
+  "rows": [
+    {
+      "width": 1,
+      "mode": "plain",
+      "responses": [
+        {
+          "request": "3618b5de1e0354a72837d3e163430118c6d79daa47823ea889529e6cf13d708d",
+          "start_s": 0.0002174230176024139,
+          "text": "[15, 3, 48, 8]",
+          "reasoning": true,
+          "finish": "stop",
+          "end_s": 0.6262308940058574
+        },
+        {
+          "request": "64f8e4ba6afcd91f9039c8259ed551e56f088c3b936bc96294e57974e4228daa",
+          "start_s": 6.318400846794248e-05,
+          "text": "[105,106,107]",
+          "reasoning": true,
+          "finish": "stop",
+          "end_s": 0.33501158200670034
+        },
+        {
+          "request": "78380b3bb3a62a482264e68cb4adff5d32b5f98bc33d201b89d71efe36ed08eb",
+          "start_s": 4.192005144432187e-05,
+          "text": "{\"label\":\"north\\\"pier\",\"active\":false}",
+          "reasoning": true,
+          "finish": "stop",
+          "end_s": 0.1856289580464363
+        },
+        {
+          "request": "6bfee56524ad69a6f90cfe3f31505b3dc0046b705c8c9c5dec93af68c59c0edd",
+          "start_s": 8.996704127639532e-05,
+          "text": "6,7,0,1,2",
+          "reasoning": true,
+          "finish": "stop",
+          "end_s": 0.31527621805435047
+        },
+        {
+          "request": "0061be151d6c97ff24f05a9b3b6ccab0da506ea0388aef09be46953fff189272",
+          "start_s": 5.278398748487234e-05,
+          "text": "B259B9,271B7E,6C5404",
+          "reasoning": true,
+          "finish": "stop",
+          "end_s": 1.5517173869884573
+        },
+        {
+          "request": "feadec7ab04e0c920b9156b5e08da61da7bfefd5fffdec92fcab6b1b236d4517",
+          "start_s": 5.500804400071502e-05,
+          "text": "{\"east\":\"865A3F\",\"west\":\"30DAFE\"}",
+          "reasoning": true,
+          "finish": "stop",
+          "end_s": 1.3523544910131022
+        },
+        {
+          "request": "bf5397e92c4a77b4a78cedbe53aabc080c52a994658c6d2e11372ea147b0ea0a",
+          "start_s": 8.937600068747997e-05,
+          "text": "4FA8F9/20C2F1",
+          "reasoning": true,
+          "finish": "stop",
+          "end_s": 2.2552530810353346
+        },
+        {
+          "request": "17cf72795f87e536afc480f6119839ee7209088214ed918ccee118df8bdb9d51",
+          "start_s": 5.414301995187998e-05,
+          "text": "INSERT INTO jobs VALUES ('0BF543','2329BC');",
+          "reasoning": true,
+          "finish": "stop",
+          "end_s": 1.4114369159797207
+        }
+      ]
+    },
+    {
+      "width": 1,
+      "mode": "plain",
+      "responses": [
+        {
+          "request": "3618b5de1e0354a72837d3e163430118c6d79daa47823ea889529e6cf13d708d",
+          "start_s": 0.0001259520067833364,
+          "text": "[15, 3, 48, 8]",
+          "reasoning": true,
+          "finish": "stop",
+          "end_s": 0.3223946180078201
+        },
+        {
+          "request": "64f8e4ba6afcd91f9039c8259ed551e56f088c3b936bc96294e57974e4228daa",
+          "start_s": 3.859197022393346e-05,
+          "text": "[105,106,107]",
+          "reasoning": true,
+          "finish": "stop",
+          "end_s": 0.3166595270158723
+        },
+        {
+          "request": "78380b3bb3a62a482264e68cb4adff5d32b5f98bc33d201b89d71efe36ed08eb",
+          "start_s": 4.00469871237874e-05,
+          "text": "{\"label\":\"north\\\"pier\",\"active\":false}",
+          "reasoning": true,
+          "finish": "stop",
+          "end_s": 0.18420873599825427
+        },
+        {
+          "request": "6bfee56524ad69a6f90cfe3f31505b3dc0046b705c8c9c5dec93af68c59c0edd",
+          "start_s": 3.996799932792783e-05,
+          "text": "6,7,0,1,2",
+          "reasoning": true,
+          "finish": "stop",
+          "end_s": 0.30492305697407573
+        },
+        {
+          "request": "0061be151d6c97ff24f05a9b3b6ccab0da506ea0388aef09be46953fff189272",
+          "start_s": 3.80799756385386e-05,
+          "text": "B259B9,271B7E,6C5404",
+          "reasoning": true,
+          "finish": "stop",
+          "end_s": 1.483847456984222
+        },
+        {
+          "request": "feadec7ab04e0c920b9156b5e08da61da7bfefd5fffdec92fcab6b1b236d4517",
+          "start_s": 6.454403046518564e-05,
+          "text": "{\"east\":\"865A3F\",\"west\":\"30DAFE\"}",
+          "reasoning": true,
+          "finish": "stop",
+          "end_s": 1.3215095659834333
+        },
+        {
+          "request": "bf5397e92c4a77b4a78cedbe53aabc080c52a994658c6d2e11372ea147b0ea0a",
+          "start_s": 4.003196954727173e-05,
+          "text": "4FA8F9/20C2F1",
+          "reasoning": true,
+          "finish": "stop",
+          "end_s": 2.206502273969818
+        },
+        {
+          "request": "17cf72795f87e536afc480f6119839ee7209088214ed918ccee118df8bdb9d51",
+          "start_s": 3.921601455658674e-05,
+          "text": "INSERT INTO jobs VALUES ('0BF543','2329BC');",
+          "reasoning": true,
+          "finish": "stop",
+          "end_s": 1.39682097901823
+        }
+      ]
+    },
+    {
+      "width": 4,
+      "mode": "plain",
+      "responses": [
+        {
+          "request": "3618b5de1e0354a72837d3e163430118c6d79daa47823ea889529e6cf13d708d",
+          "start_s": 0.0031722640269435942,
+          "text": "[15, 3, 48, 8]",
+          "reasoning": true,
+          "finish": "stop",
+          "end_s": 0.8764442950487137
+        },
+        {
+          "request": "64f8e4ba6afcd91f9039c8259ed551e56f088c3b936bc96294e57974e4228daa",
+          "start_s": 0.002688874024897814,
+          "text": "",
+          "reasoning": true,
+          "finish": "length",
+          "end_s": 16.595639392035082
+        },
+        {
+          "request": "78380b3bb3a62a482264e68cb4adff5d32b5f98bc33d201b89d71efe36ed08eb",
+          "start_s": 0.0023903940455056727,
+          "text": "{\"label\":\"north\\\"pier\",\"active\":false}",
+          "reasoning": true,
+          "finish": "stop",
+          "end_s": 1.4639755620155483
+        },
+        {
+          "request": "6bfee56524ad69a6f90cfe3f31505b3dc0046b705c8c9c5dec93af68c59c0edd",
+          "start_s": 0.0021810990292578936,
+          "text": "6,7,0,1,2",
+          "reasoning": true,
+          "finish": "stop",
+          "end_s": 1.2337033610092476
+        },
+        {
+          "request": "0061be151d6c97ff24f05a9b3b6ccab0da506ea0388aef09be46953fff189272",
+          "start_s": 0.0006128139793872833,
+          "text": "B259B9,271B7E,6C5404",
+          "reasoning": true,
+          "finish": "stop",
+          "end_s": 7.496208115015179
+        },
+        {
+          "request": "feadec7ab04e0c920b9156b5e08da61da7bfefd5fffdec92fcab6b1b236d4517",
+          "start_s": 0.0018061560112982988,
+          "text": "",
+          "reasoning": true,
+          "finish": "length",
+          "end_s": 12.373316542012617
+        },
+        {
+          "request": "bf5397e92c4a77b4a78cedbe53aabc080c52a994658c6d2e11372ea147b0ea0a",
+          "start_s": 0.0010287970071658492,
+          "text": "4FA8F9/20C2F1",
+          "reasoning": true,
+          "finish": "stop",
+          "end_s": 6.831065826991107
+        },
+        {
+          "request": "17cf72795f87e536afc480f6119839ee7209088214ed918ccee118df8bdb9d51",
+          "start_s": 0.0004379670135676861,
+          "text": "INSERT INTO jobs VALUES ('0BF543','08FC26');",
+          "reasoning": true,
+          "finish": "stop",
+          "end_s": 7.167266043019481
+        }
+      ]
+    },
+    {
+      "width": 4,
+      "mode": "plain",
+      "responses": [
+        {
+          "request": "3618b5de1e0354a72837d3e163430118c6d79daa47823ea889529e6cf13d708d",
+          "start_s": 0.002111740002874285,
+          "text": "[15, 3, 48, 8]",
+          "reasoning": true,
+          "finish": "stop",
+          "end_s": 0.9074516280088574
+        },
+        {
+          "request": "64f8e4ba6afcd91f9039c8259ed551e56f088c3b936bc96294e57974e4228daa",
+          "start_s": 0.002972346032038331,
+          "text": "[105,106,107]",
+          "reasoning": true,
+          "finish": "stop",
+          "end_s": 0.7798030039994046
+        },
+        {
+          "request": "78380b3bb3a62a482264e68cb4adff5d32b5f98bc33d201b89d71efe36ed08eb",
+          "start_s": 0.0026683140313252807,
+          "text": "{\"label\":\"north\\\"pier\",\"active\":false}",
+          "reasoning": true,
+          "finish": "stop",
+          "end_s": 1.2085293140262365
+        },
+        {
+          "request": "6bfee56524ad69a6f90cfe3f31505b3dc0046b705c8c9c5dec93af68c59c0edd",
+          "start_s": 0.001961596019100398,
+          "text": "6,7,0,1,2",
+          "reasoning": true,
+          "finish": "stop",
+          "end_s": 1.2083472030353732
+        },
+        {
+          "request": "0061be151d6c97ff24f05a9b3b6ccab0da506ea0388aef09be46953fff189272",
+          "start_s": 0.0005867989966645837,
+          "text": "",
+          "reasoning": true,
+          "finish": "length",
+          "end_s": 30.084760826954152
+        },
+        {
+          "request": "feadec7ab04e0c920b9156b5e08da61da7bfefd5fffdec92fcab6b1b236d4517",
+          "start_s": 0.0002824789844453335,
+          "text": "{\"east\":\"865A3F\",\"west\":\"30DAFE\"}",
+          "reasoning": true,
+          "finish": "stop",
+          "end_s": 21.02700223599095
+        },
+        {
+          "request": "bf5397e92c4a77b4a78cedbe53aabc080c52a994658c6d2e11372ea147b0ea0a",
+          "start_s": 0.0003369749756529927,
+          "text": "4FA8F9/20C2F1",
+          "reasoning": true,
+          "finish": "stop",
+          "end_s": 6.487734165973961
+        },
+        {
+          "request": "17cf72795f87e536afc480f6119839ee7209088214ed918ccee118df8bdb9d51",
+          "start_s": 0.00023947196314111352,
+          "text": "",
+          "reasoning": true,
+          "finish": "length",
+          "end_s": 41.9363298699609
+        }
+      ]
+    }
+  ]
+}
